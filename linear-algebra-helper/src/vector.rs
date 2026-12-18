@@ -1,6 +1,6 @@
 use std::io::Error;
 
-fn multiply_vectors(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<Vec<i32>, String> {
+pub fn multiply_vectors(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<Vec<i32>, String> {
     if vec_a.len() != vec_b.len() {
         return Err(String::from("Vector lengths must match".to_string()));
     };
@@ -14,7 +14,7 @@ fn multiply_vectors(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<Vec<i32>, String
     Ok(vec)
 }
 
-fn add_vectors(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<Vec<i32>, String> {
+pub fn add_vectors(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<Vec<i32>, String> {
     if vec_a.len() != vec_b.len() {
         return Err(String::from("Vector lengths must match".to_string()));
     };
@@ -28,7 +28,7 @@ fn add_vectors(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<Vec<i32>, String> {
     Ok(vec)
 }
 
-fn dot_product(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<i32, String> {
+pub fn dot_product(vec_a: Vec<i32>, vec_b: Vec<i32>) -> Result<i32, String> {
     if vec_a.len() != vec_b.len() {
         return Err(String::from("Vector lengths must match".to_string()));
     };
