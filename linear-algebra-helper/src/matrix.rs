@@ -17,7 +17,6 @@ pub fn add_matrices(
         let mut column = vec![];
 
         for col in 0..matrix_a[row].len() {
-            println!("{:?}", matrix_a[row][col]);
             column.push(matrix_a[row][col] + matrix_b[row][col]);
         }
 
